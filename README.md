@@ -1,1 +1,2 @@
 # tow-truck-booking
+As a computer science student, I will use Claude Code to architect, build, and refactor the full-stack web application—including a mobile-first order form, distance/cost estimation logic, and automated notifications (e.g., Telegram integration) for incoming towing requests. Beyond delivering this project, I plan to use the subscription to master AI-assisted terminal workflows, automated testing, and code generation best practices for future open-source tools.
